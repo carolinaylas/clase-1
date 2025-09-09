@@ -1,0 +1,14 @@
+import streamlit as st
+from datetime import datetime
+
+st.set_page_config(page_title="Agenda de Reunión", page_icon="📅")
+
+st.title("📅 Agenda de Reunión")
+st.write("Programa tu cita de manera rápida y sencilla.")
+
+# Guardar en sesión una sola cita
+if "cita" not in st.session_state:
+    st.session_state.cita = None
+
+# Formulario para programar la cita
+st.subheader
